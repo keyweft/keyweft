@@ -1,0 +1,7 @@
+# Review owners for the public keyweft repository.
+# Every pull request asks the owners below for review.
+* @yusukensanta
+
+# Written only by the bot PR from keyweft's private build. Changes here
+# should come from that PR, not by hand.
+/docs/reference/generated/ @yusukensanta
