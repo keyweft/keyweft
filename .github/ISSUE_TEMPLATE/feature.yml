@@ -1,0 +1,59 @@
+name: Feature request
+description: Suggest something keyweft should do
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task or the annoyance, not only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How could keyweft help?
+      description: Keys, commands or settings you have in mind.
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What do you do today instead?
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: keyweft version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: arch
+    attributes:
+      label: Processor architecture
+      options:
+        - x86_64
+        - aarch64
+        - Not sure
+    validations:
+      required: false
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Release channel
+      options:
+        - Stable
+        - Beta
+        - Nightly
+        - Built from source
+    validations:
+      required: false

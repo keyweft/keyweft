@@ -1,0 +1,45 @@
+name: General feedback
+description: Tell us how keyweft feels to use
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: keyweft version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: arch
+    attributes:
+      label: Processor architecture
+      options:
+        - x86_64
+        - aarch64
+        - Not sure
+    validations:
+      required: false
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Release channel
+      options:
+        - Stable
+        - Beta
+        - Nightly
+        - Built from source
+    validations:
+      required: false

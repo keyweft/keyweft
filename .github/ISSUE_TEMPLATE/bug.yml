@@ -1,0 +1,68 @@
+name: Bug report
+description: Something in keyweft doesn't work as expected
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please leave out addresses of private pages,
+        account names and anything else personal.
+  - type: input
+    id: version
+    attributes:
+      label: keyweft version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: arch
+    attributes:
+      label: Processor architecture
+      options:
+        - x86_64
+        - aarch64
+        - Not sure
+    validations:
+      required: false
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Release channel
+      options:
+        - Stable
+        - Beta
+        - Nightly
+        - Built from source
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a new tab
+        2. Press ...
+        3. ...
+    validations:
+      required: false
+  - type: textarea
+    id: extensions
+    attributes:
+      label: Enabled extensions or userscripts
+      description: Optional. Only if you think one of them is involved.
+    validations:
+      required: false

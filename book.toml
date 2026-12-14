@@ -1,0 +1,14 @@
+[book]
+title = "keyweft"
+authors = ["the keyweft authors"]
+description = "User guide for keyweft, a keyboard-first web browser"
+language = "en"
+src = "docs"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+git-repository-url = "https://github.com/keyweft/keyweft"
+edit-url-template = "https://github.com/keyweft/keyweft/edit/main/{path}"

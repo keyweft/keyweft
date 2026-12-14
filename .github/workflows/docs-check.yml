@@ -1,0 +1,35 @@
+# Runs on every pull request: the book must build, and the generated
+# reference folder may only hold Markdown. Uses pull_request (not
+# pull_request_target), so fork PRs run without write access or secrets.
+name: docs-check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+env:
+  MDBOOK_VERSION: "0.5.4"
+
+jobs:
+  docs-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Only Markdown in the generated reference
+        run: |
+          bad=$(find docs/reference/generated -type f ! -name '*.md')
+          if [ -n "$bad" ]; then
+            echo "::error::Only .md files are allowed in docs/reference/generated:"
+            echo "$bad"
+            exit 1
+          fi
+      - name: Install mdBook
+        run: cargo install --locked mdbook --version "$MDBOOK_VERSION"
+      - name: Build the book
+        run: mdbook build
