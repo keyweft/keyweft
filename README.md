@@ -1,4 +1,9 @@
-# keyweft
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/keyweft-logo-dark.svg">
+    <img src="assets/logo/keyweft-logo.svg" alt="keyweft" height="64">
+  </picture>
+</h1>
 
 keyweft is a keyboard-first web browser with its own engine. Every action has a
 key, in the spirit of vim: tabs, profiles, workspaces, bookmarks and layouts are
@@ -36,3 +41,5 @@ Fixes and additions to the guide are welcome as pull requests. See
   copy them into your own setup freely.
 - The keyweft application itself is proprietary software and is not covered by
   either licence.
+- The keyweft name and logo are not covered by either licence. See
+  [assets/logo](assets/logo/README.md).
