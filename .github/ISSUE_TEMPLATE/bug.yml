@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in keyweft doesn't work as expected
+description: A key, command or part of keyweft itself doesn't work as expected
 labels: ["bug", "needs-triage"]
 body:
   - type: markdown
@@ -11,7 +11,8 @@ body:
     id: version
     attributes:
       label: keyweft version
-      placeholder: "0.1.0"
+      description: The number in the name of the zip you downloaded.
+      placeholder: "0.0.1"
     validations:
       required: true
   - type: input
@@ -29,17 +30,6 @@ body:
         - x86_64
         - aarch64
         - Not sure
-    validations:
-      required: false
-  - type: dropdown
-    id: channel
-    attributes:
-      label: Release channel
-      options:
-        - Stable
-        - Beta
-        - Nightly
-        - Built from source
     validations:
       required: false
   - type: textarea

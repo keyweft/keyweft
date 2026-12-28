@@ -6,6 +6,8 @@ are about the documentation and about telling us what to fix or build.
 ## Reporting bugs and requesting features
 
 Use the [issue forms](https://github.com/keyweft/keyweft/issues/new/choose).
+There is one for a page that doesn't work in keyweft, one for a problem
+with keyweft itself, and one for requests.
 Once keyweft has its **Send feedback** button and `:feedback` command, they
 will open the same forms with your version and OS already filled in.
 
