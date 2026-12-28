@@ -9,15 +9,19 @@ keyweft is a keyboard-first web browser with its own engine. Every action has a
 key, in the spirit of vim: tabs, profiles, workspaces, bookmarks and layouts are
 all driven from the keyboard.
 
-> **Status:** early development. There are no downloads yet. When there are,
-> they will be on the [Releases](https://github.com/keyweft/keyweft/releases) page.
+> **Status:** early development. The first pre-releases are on the
+> [Releases](https://github.com/keyweft/keyweft/releases) page, for 64-bit
+> Windows. Many sites don't work yet; each release's notes say what to expect.
+
+Tried it and a page looks wrong? [Tell us which one](https://github.com/keyweft/keyweft/issues/new?template=page.yml):
+those reports decide what gets built next.
 
 Planned platforms, in order: Windows, then macOS, then Linux.
 
 ## What lives here
 
-This is keyweft's public home: the user guide, the issue tracker and,
-later, release downloads. keyweft's source code is not open source and is not
+This is keyweft's public home: the user guide, the issue tracker and
+the release downloads. keyweft's source code is not open source and is not
 in this repository.
 
 - **User guide:** the `docs/` folder, published as a website once GitHub Pages is on.

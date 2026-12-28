@@ -1,0 +1,66 @@
+name: A page doesn't work
+description: A website looks wrong, is missing parts or can't be used in keyweft
+labels: ["page", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        keyweft has its own engine and many sites don't work yet, so these
+        reports decide what gets built next. Please report only pages anyone
+        can open: no addresses of private pages, and nothing from behind a
+        sign-in.
+  - type: input
+    id: url
+    attributes:
+      label: Address of the page
+      description: A public page that shows the problem without signing in.
+      placeholder: "https://example.com/article"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What goes wrong?
+      options:
+        - It looks wrong (layout, text, colours, images)
+        - Part of the page is missing or blank
+        - Something can't be clicked, typed in or scrolled
+        - The page doesn't load at all
+        - keyweft becomes slow or stops responding
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What you see, and what you expected
+      description: >
+        Say where on the page to look. A screenshot helps a lot; check it
+        shows nothing personal before you attach it.
+    validations:
+      required: true
+  - type: dropdown
+    id: elsewhere
+    attributes:
+      label: Does the page work in another browser?
+      options:
+        - "Yes"
+        - "No"
+        - Haven't tried
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: keyweft version
+      description: The number in the name of the zip you downloaded.
+      placeholder: "0.0.1"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
