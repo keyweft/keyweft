@@ -19,6 +19,8 @@
 # Reference
 
 - [Generated reference](reference/generated/index.md)
+  - [Options](reference/generated/options.md)
+  - [Keys and commands](reference/generated/keys.md)
 
 ---
 
