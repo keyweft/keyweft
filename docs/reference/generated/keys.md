@@ -123,7 +123,7 @@ The keys keyweft starts with; `:help` in keyweft shows yours, your own mappings 
 | `:bookmark-import <file>` | Add the bookmarks from a file another browser exported (HTML). |
 | `:bookmark-open [-t] [words or keyword search]` | Open the bookmark that best matches the words, or a keyword search; alone, the bookmarks page. |
 | `:caret left\|right\|up\|down\|word-next\|word-prev\|word-end\|line-start\|line-end\|top\|bottom\|swap` | In visual mode, move the moving end of the selection by characters, laid-out lines, words or to the page's ends; a count moves that many times. swap makes the other end the one that moves. |
-| `:clear-messages` | Clear the message on the status bar and the search highlighting. |
+| `:clear-messages` | Close the popover or modal dialog shown last in the page, if one is open that Esc closes; else clear the message on the status bar and the search highlighting. |
 | `:cmap <keys> [keys it types \| <Cmd>command<CR>]` | Bind keys in the command line to keys they type (mappings in them apply) or to a &lt;Cmd>command&lt;CR>; with keys alone, show what they do. |
 | `:cmapclear` | Remove every mapping in the command line, back to keyweft's own bindings. |
 | `:cmd-set-text <text>` | Open the command line with this text typed in. |
