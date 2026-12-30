@@ -25,5 +25,4 @@ credit you in the release notes if you'd like.
 
 ## Supported versions
 
-keyweft has no public release yet. Once it does, only the latest release
-receives security fixes.
+Only the latest release receives security fixes.
